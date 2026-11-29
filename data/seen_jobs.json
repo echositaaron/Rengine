@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-11-29T14:48:30.069556+00:00",
+  "last_run": "2026-11-29T22:23:25.898138+00:00",
   "site_urls": [
    "https://workfromanywhere.app/jobs/it-infrastructure-lead-at-iceye",
    "https://workfromanywhere.app/jobs/senior-cloud-engineer-product-metrics-remote-at-clickhouse",
@@ -716,7 +716,14 @@
    "https://dailyremote.com/remote-job/devops-panama-5973914",
    "https://dailyremote.com/remote-job/devops-aws-espanol-100-remoto-5973946",
    "https://jobspresso.co/job/staff-platform-engineer-calendly/",
-   "https://dailyremote.com/remote-job/senior-devops-engineer-100-remote-worldwide-5973706"
+   "https://dailyremote.com/remote-job/senior-devops-engineer-100-remote-worldwide-5973706",
+   "https://jobspresso.co/job/engineering-manager-infrastructure-software-lightning-ai/",
+   "https://dailyremote.com/remote-job/senior-ai-dev-ops-llm-ops-5974942",
+   "https://dailyremote.com/remote-job/dev-ops-engineer-aws-5974910",
+   "https://jobspresso.co/job/principal-devops-software-engineer-rapidai/",
+   "https://dailyremote.com/remote-job/senior-dev-ops-engineer-5974734",
+   "https://dailyremote.com/remote-job/hands-on-engineering-manager-dev-ops-gcp-kubernetes-5974550",
+   "https://dailyremote.com/remote-job/senior-backend-developer-node-js-dev-ops-5974938"
   ]
  },
  "lambda|seniordirectornetworkreliabilityengineering": {
@@ -3214,5 +3221,21 @@
   "update": "",
   "variant": "sre",
   "resume": "/home/runner/work/Rengine/Rengine/data/resumes/2026-11-29/Aaron_Echosit_Andromeda_Senior_Site_Reliability_Engineer.pdf"
+ },
+ "pingidentity|seniordirectorsitereliabilityengineering": {
+  "title": "Senior Director, Site Reliability Engineering",
+  "company": "Ping Identity",
+  "url": "https://weworkremotely.com/remote-jobs/ping-identity-senior-director-site-reliability-engineering",
+  "source": "WeWorkRemotely",
+  "score": 89,
+  "priority": "Apply",
+  "status": "ok",
+  "elig": "Worldwide (Anywhere in the World)",
+  "salary": "$175,000–$250,000",
+  "posted": "2026-11-29T18:32:54+00:00",
+  "sent": "2026-11-29T22:23:25.898138+00:00",
+  "update": "",
+  "variant": "sre",
+  "resume": "/home/runner/work/Rengine/Rengine/data/resumes/2026-11-30/Aaron_Echosit_Ping_Identity_Senior_Director_Site_Reliability_Engineering.pdf"
  }
 }
